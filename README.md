@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-23-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-24-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-6-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `23` | `72%` | `██████████░░░░` |
-| 🟡 **Medium** | `6` | `19%` | `███░░░░░░░░░░░` |
+| 🟢 **Easy** | `24` | `73%` | `██████████░░░░` |
+| 🟡 **Medium** | `6` | `18%` | `███░░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `9%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `25` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `26` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,29 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **326. Power of Three** |
+| **Latest Solved** | **206. Reverse Linked List** |
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Thu, 12 Nov 2026 06:22:06 GMT` |
+| **Last Synchronized** | `Sat, 12 Dec 2026 13:35:58 GMT` |
+
+---
+
+<!-- CodeSync Topics Start -->
+
+## 📚 Problems by Topic
+
+### Linked List
+| Problem | Platform |
+| :--- | :--- |
+| [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
+
+### Recursion
+| Problem | Platform |
+| :--- | :--- |
+| [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
+
+<!-- CodeSync Topics End -->
 
 ---
 
