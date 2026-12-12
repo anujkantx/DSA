@@ -1,12 +1,12 @@
 {
   "totalSolved": 38,
   "difficulties": {
-    "easy": 23,
+    "easy": 24,
     "medium": 6,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 25,
+    "leetcode": 26,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "326. Power of Three",
+    "title": "206. Reverse Linked List",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-11-12T06:22:06.068Z"
+    "syncedAt": "2026-12-12T13:35:58.238Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
