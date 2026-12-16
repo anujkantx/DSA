@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-25-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-26-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-7-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `25` | `71%` | `██████████░░░░` |
-| 🟡 **Medium** | `7` | `20%` | `███░░░░░░░░░░░` |
-| 🔴 **Hard** | `3` | `9%` | `█░░░░░░░░░░░░░` |
+| 🟢 **Easy** | `26` | `72%` | `██████████░░░░` |
+| 🟡 **Medium** | `7` | `19%` | `███░░░░░░░░░░░` |
+| 🔴 **Hard** | `3` | `8%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `28` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `29` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **142. Linked List Cycle II** |
+| **Latest Solved** | **203. Remove Linked List Elements** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Medium` |
+| **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Wed, 16 Dec 2026 12:29:37 GMT` |
+| **Last Synchronized** | `Wed, 16 Dec 2026 13:32:40 GMT` |
 
 ---
 
@@ -83,11 +83,13 @@
 | :--- | :--- |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
+| [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 
 ### Recursion
 | Problem | Platform |
 | :--- | :--- |
+| [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 
 ### Two Pointers
