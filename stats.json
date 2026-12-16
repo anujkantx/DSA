@@ -1,12 +1,12 @@
 {
   "totalSolved": 38,
   "difficulties": {
-    "easy": 25,
+    "easy": 26,
     "medium": 7,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 28,
+    "leetcode": 29,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "142. Linked List Cycle II",
+    "title": "203. Remove Linked List Elements",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Medium",
-    "syncedAt": "2026-12-16T12:29:37.834Z"
+    "difficulty": "Easy",
+    "syncedAt": "2026-12-16T13:32:40.510Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
