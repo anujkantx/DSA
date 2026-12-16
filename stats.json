@@ -2,11 +2,11 @@
   "totalSolved": 38,
   "difficulties": {
     "easy": 25,
-    "medium": 6,
+    "medium": 7,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 27,
+    "leetcode": 28,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "141. Linked List Cycle",
+    "title": "142. Linked List Cycle II",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Easy",
-    "syncedAt": "2026-12-16T11:51:19.415Z"
+    "difficulty": "Medium",
+    "syncedAt": "2026-12-16T12:29:37.834Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
