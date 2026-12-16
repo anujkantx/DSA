@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-24-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-25-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-6-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `24` | `73%` | `██████████░░░░` |
-| 🟡 **Medium** | `6` | `18%` | `███░░░░░░░░░░░` |
+| 🟢 **Easy** | `25` | `74%` | `██████████░░░░` |
+| 🟡 **Medium** | `6` | `18%` | `██░░░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `9%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `26` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `27` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **206. Reverse Linked List** |
+| **Latest Solved** | **141. Linked List Cycle** |
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Sat, 12 Dec 2026 13:35:58 GMT` |
+| **Last Synchronized** | `Wed, 16 Dec 2026 11:51:19 GMT` |
 
 ---
 
@@ -66,15 +66,31 @@
 
 ## 📚 Problems by Topic
 
+### Floyd's Cycle Finding Algorithm
+| Problem | Platform |
+| :--- | :--- |
+| [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
+
+### Hash Table
+| Problem | Platform |
+| :--- | :--- |
+| [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
+
 ### Linked List
 | Problem | Platform |
 | :--- | :--- |
+| [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 
 ### Recursion
 | Problem | Platform |
 | :--- | :--- |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
+
+### Two Pointers
+| Problem | Platform |
+| :--- | :--- |
+| [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 
 <!-- CodeSync Topics End -->
 
