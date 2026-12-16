@@ -1,12 +1,12 @@
 {
   "totalSolved": 38,
   "difficulties": {
-    "easy": 24,
+    "easy": 25,
     "medium": 6,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 26,
+    "leetcode": 27,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "206. Reverse Linked List",
+    "title": "141. Linked List Cycle",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-12T13:35:58.238Z"
+    "syncedAt": "2026-12-16T11:51:19.415Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
