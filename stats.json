@@ -1,12 +1,12 @@
 {
   "totalSolved": 38,
   "difficulties": {
-    "easy": 26,
+    "easy": 27,
     "medium": 7,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 29,
+    "leetcode": 30,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "203. Remove Linked List Elements",
+    "title": "21. Merge Two Sorted Lists",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-16T13:32:40.510Z"
+    "syncedAt": "2026-12-18T15:44:44.247Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
