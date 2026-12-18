@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-27-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-28-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-7-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `27` | `73%` | `██████████░░░░` |
-| 🟡 **Medium** | `7` | `19%` | `███░░░░░░░░░░░` |
+| 🟢 **Easy** | `28` | `74%` | `██████████░░░░` |
+| 🟡 **Medium** | `7` | `18%` | `███░░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `8%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `30` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `31` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **21. Merge Two Sorted Lists** |
+| **Latest Solved** | **160. Intersection of Two Linked Lists** |
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Fri, 18 Dec 2026 15:44:44 GMT` |
+| **Last Synchronized** | `Fri, 18 Dec 2026 16:30:21 GMT` |
 
 ---
 
@@ -77,6 +77,7 @@
 | :--- | :--- |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
+| [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
 
 ### Linked List
 | Problem | Platform |
@@ -84,6 +85,7 @@
 | [21. Merge Two Sorted Lists](LeetCode/Linked-List/21-Merge-Two-Sorted-Lists) | `LeetCode` |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
+| [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 
@@ -99,6 +101,7 @@
 | :--- | :--- |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
+| [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
 
 <!-- CodeSync Topics End -->
 
