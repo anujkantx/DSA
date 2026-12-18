@@ -1,12 +1,12 @@
 {
   "totalSolved": 38,
   "difficulties": {
-    "easy": 27,
+    "easy": 28,
     "medium": 7,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 30,
+    "leetcode": 31,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "21. Merge Two Sorted Lists",
+    "title": "160. Intersection of Two Linked Lists",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-18T15:44:44.247Z"
+    "syncedAt": "2026-12-18T16:30:21.061Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
