@@ -1,12 +1,12 @@
 {
-  "totalSolved": 38,
+  "totalSolved": 39,
   "difficulties": {
-    "easy": 28,
+    "easy": 29,
     "medium": 7,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 31,
+    "leetcode": 32,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "160. Intersection of Two Linked Lists",
+    "title": "83. Remove Duplicates from Sorted List",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-18T16:30:21.061Z"
+    "syncedAt": "2026-12-19T06:06:51.877Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
