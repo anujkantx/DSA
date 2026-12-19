@@ -1,12 +1,12 @@
 {
-  "totalSolved": 39,
+  "totalSolved": 40,
   "difficulties": {
     "easy": 29,
-    "medium": 7,
+    "medium": 8,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 32,
+    "leetcode": 33,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "83. Remove Duplicates from Sorted List",
+    "title": "2. Add Two Numbers",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Easy",
-    "syncedAt": "2026-12-19T06:06:51.877Z"
+    "difficulty": "Medium",
+    "syncedAt": "2026-12-19T06:44:46.281Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
