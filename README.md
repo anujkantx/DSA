@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-39-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-40-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -26,7 +26,7 @@
 <div align="center">
 
 [![Easy](https://img.shields.io/badge/Easy-29-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
-[![Medium](https://img.shields.io/badge/Medium-7-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Medium](https://img.shields.io/badge/Medium-8-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
 </div>
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `29` | `74%` | `██████████░░░░` |
-| 🟡 **Medium** | `7` | `18%` | `███░░░░░░░░░░░` |
+| 🟢 **Easy** | `29` | `73%` | `██████████░░░░` |
+| 🟡 **Medium** | `8` | `20%` | `███░░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `8%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `32` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `33` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **83. Remove Duplicates from Sorted List** |
+| **Latest Solved** | **2. Add Two Numbers** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Easy` |
+| **Difficulty** | `Medium` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Sat, 19 Dec 2026 06:06:51 GMT` |
+| **Last Synchronized** | `Sat, 19 Dec 2026 06:44:46 GMT` |
 
 ---
 
@@ -82,6 +82,7 @@
 ### Linked List
 | Problem | Platform |
 | :--- | :--- |
+| [2. Add Two Numbers](LeetCode/Linked-List/2-Add-Two-Numbers) | `LeetCode` |
 | [21. Merge Two Sorted Lists](LeetCode/Linked-List/21-Merge-Two-Sorted-Lists) | `LeetCode` |
 | [83. Remove Duplicates from Sorted List](LeetCode/Linked-List/83-Remove-Duplicates-from-Sorted-List) | `LeetCode` |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
@@ -90,9 +91,15 @@
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 
+### Math
+| Problem | Platform |
+| :--- | :--- |
+| [2. Add Two Numbers](LeetCode/Linked-List/2-Add-Two-Numbers) | `LeetCode` |
+
 ### Recursion
 | Problem | Platform |
 | :--- | :--- |
+| [2. Add Two Numbers](LeetCode/Linked-List/2-Add-Two-Numbers) | `LeetCode` |
 | [21. Merge Two Sorted Lists](LeetCode/Linked-List/21-Merge-Two-Sorted-Lists) | `LeetCode` |
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
