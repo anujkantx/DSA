@@ -13,31 +13,20 @@ public:
     ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
         ListNode* sum = new ListNode(0);
         ListNode* s = sum;
-        ListNode* n1 = l1;
-        ListNode* n2 = l2;
         int carry = 0;
-        while(n1!=NULL || n2!=NULL){
+        while(l1!=NULL || l2!=NULL || carry){
             int summ = carry;
-            if(n1!=NULL){
-                summ += n1->val;
+            if(l1!=NULL){
+                summ += l1->val;
+                l1 = l1->next;
             }
-            if(n2!=NULL){
-                summ += n2->val;
+            if(l2!=NULL){
+                summ += l2->val;
+                l2 = l2->next;
             }
-            int digit = summ%10;
-            s->next = new ListNode(digit);
-            carry = (summ - digit)/10;
+            carry = summ/10;
+            s->next = new ListNode(summ%10);
             s = s->next;
-
-            if(n1!=NULL){
-                n1=n1->next;
-            }
-            if(n2!=NULL){
-                n2=n2->next;
-            }
-        }
-        if(carry>0){
-            s->next = new ListNode(carry);
         }
         return sum->next;
     }
