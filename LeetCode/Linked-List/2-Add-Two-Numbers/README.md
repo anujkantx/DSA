@@ -11,12 +11,10 @@
 | **Platform** | [LeetCode](https://leetcode.com/problems/add-two-numbers) |
 | **Problem Link** | [View Problem on LeetCode](https://leetcode.com/problems/add-two-numbers) |
 | **Language** | `C++` |
-| **Runtime** | `6 ms (Beats 6.37%)` |
-| **Memory** | `77 MB (Beats 53.96%)` |
 | **Estimated Time Complexity** | `O(N)` |
 | **Estimated Space Complexity** | `O(1)` |
 | **Topics / Tags** | `Linked List`, `Math`, `Recursion` |
-| **Synchronized At** | `Sat, 19 Dec 2026 06:44:42 GMT` |
+| **Synchronized At** | `Sat, 19 Dec 2026 06:50:57 GMT` |
 
 ---
 
