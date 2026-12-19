@@ -58,7 +58,7 @@
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Medium` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Sat, 19 Dec 2026 06:44:46 GMT` |
+| **Last Synchronized** | `Sat, 19 Dec 2026 06:51:00 GMT` |
 
 ---
 
