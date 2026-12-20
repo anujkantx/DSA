@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-40-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-41-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-29-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-30-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-8-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `29` | `73%` | `██████████░░░░` |
+| 🟢 **Easy** | `30` | `73%` | `██████████░░░░` |
 | 🟡 **Medium** | `8` | `20%` | `███░░░░░░░░░░░` |
-| 🔴 **Hard** | `3` | `8%` | `█░░░░░░░░░░░░░` |
+| 🔴 **Hard** | `3` | `7%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `33` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `34` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **2. Add Two Numbers** |
+| **Latest Solved** | **234. Palindrome Linked List** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Medium` |
+| **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Sat, 19 Dec 2026 06:51:00 GMT` |
+| **Last Synchronized** | `Sun, 20 Dec 2026 14:58:21 GMT` |
 
 ---
 
@@ -90,6 +90,7 @@
 | [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
+| [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 
 ### Math
 | Problem | Platform |
@@ -103,6 +104,12 @@
 | [21. Merge Two Sorted Lists](LeetCode/Linked-List/21-Merge-Two-Sorted-Lists) | `LeetCode` |
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
+| [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
+
+### Stack
+| Problem | Platform |
+| :--- | :--- |
+| [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 
 ### Two Pointers
 | Problem | Platform |
@@ -110,6 +117,7 @@
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
 | [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
+| [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 
 <!-- CodeSync Topics End -->
 
