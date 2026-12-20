@@ -1,12 +1,12 @@
 {
-  "totalSolved": 40,
+  "totalSolved": 41,
   "difficulties": {
-    "easy": 29,
+    "easy": 30,
     "medium": 8,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 33,
+    "leetcode": 34,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "2. Add Two Numbers",
+    "title": "234. Palindrome Linked List",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Medium",
-    "syncedAt": "2026-12-19T06:51:00.803Z"
+    "difficulty": "Easy",
+    "syncedAt": "2026-12-20T14:58:21.453Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
