@@ -1,12 +1,12 @@
 {
-  "totalSolved": 41,
+  "totalSolved": 42,
   "difficulties": {
-    "easy": 30,
+    "easy": 31,
     "medium": 8,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 34,
+    "leetcode": 35,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "234. Palindrome Linked List",
+    "title": "876. Middle of the Linked List",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-20T14:58:21.453Z"
+    "syncedAt": "2026-12-21T16:09:55.676Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
