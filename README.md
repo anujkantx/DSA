@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-42-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-43-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-31-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-32-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-8-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,7 +35,7 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `31` | `74%` | `██████████░░░░` |
+| 🟢 **Easy** | `32` | `74%` | `██████████░░░░` |
 | 🟡 **Medium** | `8` | `19%` | `███░░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `7%` | `█░░░░░░░░░░░░░` |
 
@@ -43,7 +43,7 @@
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `35` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `36` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `6` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,17 +54,22 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **876. Middle of the Linked List** |
+| **Latest Solved** | **977. Squares of a Sorted Array** |
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Mon, 21 Dec 2026 16:09:55 GMT` |
+| **Last Synchronized** | `Tue, 22 Dec 2026 15:08:22 GMT` |
 
 ---
 
 <!-- CodeSync Topics Start -->
 
 ## 📚 Problems by Topic
+
+### Array
+| Problem | Platform |
+| :--- | :--- |
+| [977. Squares of a Sorted Array](LeetCode/Array/977-Squares-of-a-Sorted-Array) | `LeetCode` |
 
 ### Floyd's Cycle Finding Algorithm
 | Problem | Platform |
@@ -107,6 +112,11 @@
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 | [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 
+### Sorting
+| Problem | Platform |
+| :--- | :--- |
+| [977. Squares of a Sorted Array](LeetCode/Array/977-Squares-of-a-Sorted-Array) | `LeetCode` |
+
 ### Stack
 | Problem | Platform |
 | :--- | :--- |
@@ -120,6 +130,7 @@
 | [160. Intersection of Two Linked Lists](LeetCode/Hash-Table/160-Intersection-of-Two-Linked-Lists) | `LeetCode` |
 | [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 | [876. Middle of the Linked List](LeetCode/Linked-List/876-Middle-of-the-Linked-List) | `LeetCode` |
+| [977. Squares of a Sorted Array](LeetCode/Array/977-Squares-of-a-Sorted-Array) | `LeetCode` |
 
 <!-- CodeSync Topics End -->
 
