@@ -1,12 +1,12 @@
 {
-  "totalSolved": 42,
+  "totalSolved": 43,
   "difficulties": {
-    "easy": 31,
+    "easy": 32,
     "medium": 8,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 35,
+    "leetcode": 36,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "876. Middle of the Linked List",
+    "title": "977. Squares of a Sorted Array",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-21T16:09:55.676Z"
+    "syncedAt": "2026-12-22T15:08:22.831Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
