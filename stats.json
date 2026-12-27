@@ -1,12 +1,12 @@
 {
-  "totalSolved": 44,
+  "totalSolved": 45,
   "difficulties": {
     "easy": 32,
-    "medium": 9,
+    "medium": 10,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 37,
+    "leetcode": 38,
     "geeksforgeeks": 6,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "148. Sort List",
+    "title": "143. Reorder List",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-27T14:23:28.058Z"
+    "syncedAt": "2026-12-27T15:22:47.456Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
