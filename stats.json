@@ -1,12 +1,12 @@
 {
-  "totalSolved": 51,
+  "totalSolved": 52,
   "difficulties": {
     "easy": 32,
-    "medium": 11,
+    "medium": 12,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 40,
+    "leetcode": 41,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -18,7 +18,7 @@
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-27T18:57:10.853Z"
+    "syncedAt": "2026-12-27T18:57:40.203Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
