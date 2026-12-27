@@ -1,12 +1,12 @@
 {
-  "totalSolved": 50,
+  "totalSolved": 51,
   "difficulties": {
     "easy": 32,
-    "medium": 10,
+    "medium": 11,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 39,
+    "leetcode": 40,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "143. Reorder List",
+    "title": "486. Predict the Winner",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-27T15:22:47.456Z"
+    "syncedAt": "2026-12-27T18:57:10.853Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
