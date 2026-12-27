@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-51-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-52-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -26,7 +26,7 @@
 <div align="center">
 
 [![Easy](https://img.shields.io/badge/Easy-32-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
-[![Medium](https://img.shields.io/badge/Medium-11-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Medium](https://img.shields.io/badge/Medium-12-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
 </div>
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `32` | `70%` | `██████████░░░░` |
-| 🟡 **Medium** | `11` | `24%` | `███░░░░░░░░░░░` |
-| 🔴 **Hard** | `3` | `7%` | `█░░░░░░░░░░░░░` |
+| 🟢 **Easy** | `32` | `68%` | `██████████░░░░` |
+| 🟡 **Medium** | `12` | `26%` | `████░░░░░░░░░░` |
+| 🔴 **Hard** | `3` | `6%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `40` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `41` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -58,7 +58,7 @@
 | **Platform** | `LeetCode` |
 | **Difficulty** | `Medium` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Sun, 27 Dec 2026 18:57:10 GMT` |
+| **Last Synchronized** | `Sun, 27 Dec 2026 18:57:40 GMT` |
 
 ---
 
@@ -74,6 +74,7 @@
 ### Array
 | Problem | Platform |
 | :--- | :--- |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 | [977. Squares of a Sorted Array](LeetCode/Array/977-Squares-of-a-Sorted-Array) | `LeetCode` |
 
 ### Divide and Conquer
@@ -81,11 +82,21 @@
 | :--- | :--- |
 | [148. Sort List](LeetCode/Linked-List/148-Sort-List) | `LeetCode` |
 
+### Dynamic Programming
+| Problem | Platform |
+| :--- | :--- |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
+
 ### Floyd's Cycle Finding Algorithm
 | Problem | Platform |
 | :--- | :--- |
 | [141. Linked List Cycle](LeetCode/Hash-Table/141-Linked-List-Cycle) | `LeetCode` |
 | [142. Linked List Cycle II](LeetCode/Hash-Table/142-Linked-List-Cycle-II) | `LeetCode` |
+
+### Game Theory
+| Problem | Platform |
+| :--- | :--- |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 
 ### Hash Table
 | Problem | Platform |
@@ -114,11 +125,17 @@
 | Problem | Platform |
 | :--- | :--- |
 | [2. Add Two Numbers](LeetCode/Linked-List/2-Add-Two-Numbers) | `LeetCode` |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 
 ### Merge Sort
 | Problem | Platform |
 | :--- | :--- |
 | [148. Sort List](LeetCode/Linked-List/148-Sort-List) | `LeetCode` |
+
+### Minimax
+| Problem | Platform |
+| :--- | :--- |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 
 ### Recursion
 | Problem | Platform |
@@ -129,6 +146,7 @@
 | [203. Remove Linked List Elements](LeetCode/Linked-List/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/Linked-List/206-Reverse-Linked-List) | `LeetCode` |
 | [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 
 ### Sorting
 | Problem | Platform |
@@ -153,6 +171,11 @@
 | [234. Palindrome Linked List](LeetCode/Linked-List/234-Palindrome-Linked-List) | `LeetCode` |
 | [876. Middle of the Linked List](LeetCode/Linked-List/876-Middle-of-the-Linked-List) | `LeetCode` |
 | [977. Squares of a Sorted Array](LeetCode/Array/977-Squares-of-a-Sorted-Array) | `LeetCode` |
+
+### Zero-Sum Game
+| Problem | Platform |
+| :--- | :--- |
+| [486. Predict the Winner](LeetCode/Array/486-Predict-the-Winner) | `LeetCode` |
 
 <!-- CodeSync Topics End -->
 
