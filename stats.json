@@ -1,12 +1,12 @@
 {
-  "totalSolved": 61,
+  "totalSolved": 62,
   "difficulties": {
-    "easy": 36,
+    "easy": 37,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 50,
+    "leetcode": 51,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "3517. Smallest Palindromic Rearrangement I",
+    "title": "2351. First Letter to Appear Twice",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Medium",
-    "syncedAt": "2026-12-30T19:21:46.127Z"
+    "difficulty": "Easy",
+    "syncedAt": "2026-12-30T19:24:13.559Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
