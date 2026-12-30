@@ -1,12 +1,12 @@
 {
-  "totalSolved": 58,
+  "totalSolved": 59,
   "difficulties": {
-    "easy": 34,
+    "easy": 35,
     "medium": 16,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 47,
+    "leetcode": 48,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "704. Binary Search",
+    "title": "3536. Maximum Product of Two Digits",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:13:58.219Z"
+    "syncedAt": "2026-12-30T19:18:51.718Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
