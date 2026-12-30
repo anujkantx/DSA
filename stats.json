@@ -1,12 +1,12 @@
 {
-  "totalSolved": 57,
+  "totalSolved": 58,
   "difficulties": {
-    "easy": 33,
+    "easy": 34,
     "medium": 16,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 46,
+    "leetcode": 47,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "387. First Unique Character in a String",
+    "title": "704. Binary Search",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:12:15.442Z"
+    "syncedAt": "2026-12-30T19:13:58.219Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
