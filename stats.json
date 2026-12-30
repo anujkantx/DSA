@@ -1,12 +1,12 @@
 {
-  "totalSolved": 66,
+  "totalSolved": 67,
   "difficulties": {
-    "easy": 41,
+    "easy": 42,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 55,
+    "leetcode": 56,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "3875. Construct Uniform Parity Array I",
+    "title": "3870. Count Commas in Range",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:34:27.943Z"
+    "syncedAt": "2026-12-30T19:35:40.906Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
