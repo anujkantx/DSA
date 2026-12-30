@@ -1,12 +1,12 @@
 {
-  "totalSolved": 65,
+  "totalSolved": 66,
   "difficulties": {
-    "easy": 40,
+    "easy": 41,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 54,
+    "leetcode": 55,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "1480. Running Sum of 1d Array",
+    "title": "3875. Construct Uniform Parity Array I",
     "platform": "LeetCode",
-    "language": "Python",
+    "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:33:20.079Z"
+    "syncedAt": "2026-12-30T19:34:27.943Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
