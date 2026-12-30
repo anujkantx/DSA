@@ -1,12 +1,12 @@
 {
-  "totalSolved": 56,
+  "totalSolved": 57,
   "difficulties": {
-    "easy": 32,
+    "easy": 33,
     "medium": 16,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 45,
+    "leetcode": 46,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "442. Find All Duplicates in an Array",
+    "title": "387. First Unique Character in a String",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Medium",
-    "syncedAt": "2026-12-30T19:11:32.615Z"
+    "difficulty": "Easy",
+    "syncedAt": "2026-12-30T19:12:15.442Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
