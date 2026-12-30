@@ -1,12 +1,12 @@
 {
-  "totalSolved": 55,
+  "totalSolved": 56,
   "difficulties": {
     "easy": 32,
-    "medium": 15,
+    "medium": 16,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 44,
+    "leetcode": 45,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "19. Remove Nth Node From End of List",
+    "title": "442. Find All Duplicates in an Array",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-30T19:08:06.569Z"
+    "syncedAt": "2026-12-30T19:11:32.615Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
