@@ -1,12 +1,12 @@
 {
-  "totalSolved": 64,
+  "totalSolved": 65,
   "difficulties": {
-    "easy": 39,
+    "easy": 40,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 53,
+    "leetcode": 54,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "392. Is Subsequence",
+    "title": "1480. Running Sum of 1d Array",
     "platform": "LeetCode",
-    "language": "C++",
+    "language": "Python",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:27:55.292Z"
+    "syncedAt": "2026-12-30T19:33:20.079Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
