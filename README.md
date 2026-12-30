@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-60-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-61-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -26,7 +26,7 @@
 <div align="center">
 
 [![Easy](https://img.shields.io/badge/Easy-36-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
-[![Medium](https://img.shields.io/badge/Medium-16-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Medium](https://img.shields.io/badge/Medium-17-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
 </div>
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `36` | `65%` | `█████████░░░░░` |
-| 🟡 **Medium** | `16` | `29%` | `████░░░░░░░░░░` |
+| 🟢 **Easy** | `36` | `64%` | `█████████░░░░░` |
+| 🟡 **Medium** | `17` | `30%` | `████░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `5%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `49` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `50` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **628. Maximum Product of Three Numbers** |
+| **Latest Solved** | **3517. Smallest Palindromic Rearrangement I** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Easy` |
+| **Difficulty** | `Medium` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Wed, 30 Dec 2026 19:19:57 GMT` |
+| **Last Synchronized** | `Wed, 30 Dec 2026 19:21:46 GMT` |
 
 ---
 
@@ -73,6 +73,7 @@
 | [486. Predict the Winner](LeetCode/Algorithms/486-Predict-the-Winner) | `LeetCode` |
 | [628. Maximum Product of Three Numbers](LeetCode/Algorithms/628-Maximum-Product-of-Three-Numbers) | `LeetCode` |
 | [704. Binary Search](LeetCode/Algorithms/704-Binary-Search) | `LeetCode` |
+| [3517. Smallest Palindromic Rearrangement I](LeetCode/Algorithms/3517-Smallest-Palindromic-Rearrangement-I) | `LeetCode` |
 | [3536. Maximum Product of Two Digits](LeetCode/Algorithms/3536-Maximum-Product-of-Two-Digits) | `LeetCode` |
 
 ### Array
