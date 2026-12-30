@@ -1,12 +1,12 @@
 {
-  "totalSolved": 92,
+  "totalSolved": 98,
   "difficulties": {
-    "easy": 57,
-    "medium": 30,
+    "easy": 59,
+    "medium": 34,
     "hard": 5
   },
   "platforms": {
-    "leetcode": 81,
+    "leetcode": 87,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,

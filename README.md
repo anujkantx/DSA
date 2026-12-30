@@ -5,7 +5,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-92-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-98-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -22,8 +22,8 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-57-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
-[![Medium](https://img.shields.io/badge/Medium-30-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-59-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Medium](https://img.shields.io/badge/Medium-34-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-5-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
 </div>
@@ -32,15 +32,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `57` | `62%` | `█████████░░░░░` |
-| 🟡 **Medium** | `30` | `33%` | `█████░░░░░░░░░` |
+| 🟢 **Easy** | `59` | `60%` | `████████░░░░░░` |
+| 🟡 **Medium** | `34` | `35%` | `█████░░░░░░░░░` |
 | 🔴 **Hard** | `5` | `5%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `81` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `87` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **Take You Forward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -98,12 +98,14 @@
 | :--- | :--- |
 | [26. Remove Duplicates from Sorted Array](LeetCode/26-Remove-Duplicates-from-Sorted-Array) | `LeetCode` |
 | [33. Search in Rotated Sorted Array](LeetCode/33-Search-in-Rotated-Sorted-Array) | `LeetCode` |
+| [35. Search Insert Position](LeetCode/35-Search-Insert-Position) | `LeetCode` |
 | [37. Sudoku Solver](LeetCode/37-Sudoku-Solver) | `LeetCode` |
 | [42. Trapping Rain Water](LeetCode/42-Trapping-Rain-Water) | `LeetCode` |
 | [46. Permutations](LeetCode/46-Permutations) | `LeetCode` |
 | [51. N-Queens](LeetCode/51-N-Queens) | `LeetCode` |
 | [53. Maximum Subarray](LeetCode/53-Maximum-Subarray) | `LeetCode` |
 | [54. Spiral Matrix](LeetCode/54-Spiral-Matrix) | `LeetCode` |
+| [63. Unique Paths II](LeetCode/63-Unique-Paths-II) | `LeetCode` |
 | [74. Search a 2D Matrix](LeetCode/74-Search-a-2D-Matrix) | `LeetCode` |
 | [78. Subsets](LeetCode/78-Subsets) | `LeetCode` |
 | [88. Merge Sorted Array](LeetCode/88-Merge-Sorted-Array) | `LeetCode` |
@@ -114,6 +116,7 @@
 | [189. Rotate Array](LeetCode/189-Rotate-Array) | `LeetCode` |
 | [240. Search a 2D Matrix II](LeetCode/240-Search-a-2D-Matrix-II) | `LeetCode` |
 | [283. Move Zeroes](LeetCode/283-Move-Zeroes) | `LeetCode` |
+| [300. Longest Increasing Subsequence](LeetCode/300-Longest-Increasing-Subsequence) | `LeetCode` |
 | [442. Find All Duplicates in an Array](LeetCode/442-Find-All-Duplicates-in-an-Array) | `LeetCode` |
 | [486. Predict the Winner](LeetCode/486-Predict-the-Winner) | `LeetCode` |
 | [628. Maximum Product of Three Numbers](LeetCode/628-Maximum-Product-of-Three-Numbers) | `LeetCode` |
@@ -161,10 +164,12 @@
 | Problem | Platform |
 | :--- | :--- |
 | [33. Search in Rotated Sorted Array](LeetCode/33-Search-in-Rotated-Sorted-Array) | `LeetCode` |
+| [35. Search Insert Position](LeetCode/35-Search-Insert-Position) | `LeetCode` |
 | [74. Search a 2D Matrix](LeetCode/74-Search-a-2D-Matrix) | `LeetCode` |
 | [153. Find Minimum in Rotated Sorted Array](LeetCode/153-Find-Minimum-in-Rotated-Sorted-Array) | `LeetCode` |
 | [167. Two Sum II - Input Array Is Sorted](LeetCode/167-Two-Sum-II-Input-Array-Is-Sorted) | `LeetCode` |
 | [240. Search a 2D Matrix II](LeetCode/240-Search-a-2D-Matrix-II) | `LeetCode` |
+| [300. Longest Increasing Subsequence](LeetCode/300-Longest-Increasing-Subsequence) | `LeetCode` |
 | [704. Binary Search](LeetCode/704-Binary-Search) | `LeetCode` |
 | [1539. Kth Missing Positive Number](LeetCode/1539-Kth-Missing-Positive-Number) | `LeetCode` |
 | [2089. Find Target Indices After Sorting Array](LeetCode/2089-Find-Target-Indices-After-Sorting-Array) | `LeetCode` |
@@ -215,6 +220,11 @@
 | [Rotate Array by One](GeeksforGeeks/Rotate-Array-by-One) | `GeeksforGeeks` |
 | [Solve the Sudoku](GeeksforGeeks/Solve-the-Sudoku) | `GeeksforGeeks` |
 | [Ways to Reach the n'th Stair](GeeksforGeeks/Ways-to-Reach-the-n'th-Stair) | `GeeksforGeeks` |
+
+### Combinatorics
+| Problem | Platform |
+| :--- | :--- |
+| [62. Unique Paths](LeetCode/62-Unique-Paths) | `LeetCode` |
 
 ### Company Tags
 | Problem | Platform |
@@ -270,9 +280,12 @@
 | :--- | :--- |
 | [42. Trapping Rain Water](LeetCode/42-Trapping-Rain-Water) | `LeetCode` |
 | [53. Maximum Subarray](LeetCode/53-Maximum-Subarray) | `LeetCode` |
+| [62. Unique Paths](LeetCode/62-Unique-Paths) | `LeetCode` |
+| [63. Unique Paths II](LeetCode/63-Unique-Paths-II) | `LeetCode` |
 | [70. Climbing Stairs](LeetCode/70-Climbing-Stairs) | `LeetCode` |
 | [121. Best Time to Buy and Sell Stock](LeetCode/121-Best-Time-to-Buy-and-Sell-Stock) | `LeetCode` |
 | [174. Dungeon Game](LeetCode/174-Dungeon-Game) | `LeetCode` |
+| [300. Longest Increasing Subsequence](LeetCode/300-Longest-Increasing-Subsequence) | `LeetCode` |
 | [392. Is Subsequence](LeetCode/392-Is-Subsequence) | `LeetCode` |
 | [486. Predict the Winner](LeetCode/486-Predict-the-Winner) | `LeetCode` |
 | [509. Fibonacci Number](LeetCode/509-Fibonacci-Number) | `LeetCode` |
@@ -407,6 +420,11 @@
 | :--- | :--- |
 | [Longest Common Subsequence](GeeksforGeeks/Longest-Common-Subsequence) | `GeeksforGeeks` |
 
+### Longest Increasing Subsequence
+| Problem | Platform |
+| :--- | :--- |
+| [300. Longest Increasing Subsequence](LeetCode/300-Longest-Increasing-Subsequence) | `LeetCode` |
+
 ### MakeMyTrip
 | Problem | Platform |
 | :--- | :--- |
@@ -424,6 +442,7 @@
 | :--- | :--- |
 | [2. Add Two Numbers](LeetCode/2-Add-Two-Numbers) | `LeetCode` |
 | [9. Palindrome Number](LeetCode/9-Palindrome-Number) | `LeetCode` |
+| [62. Unique Paths](LeetCode/62-Unique-Paths) | `LeetCode` |
 | [70. Climbing Stairs](LeetCode/70-Climbing-Stairs) | `LeetCode` |
 | [189. Rotate Array](LeetCode/189-Rotate-Array) | `LeetCode` |
 | [231. Power of Two](LeetCode/231-Power-of-Two) | `LeetCode` |
@@ -440,6 +459,7 @@
 | [3536. Maximum Product of Two Digits](LeetCode/3536-Maximum-Product-of-Two-Digits) | `LeetCode` |
 | [3550. Smallest Index With Digit Sum Equal to Index](LeetCode/3550-Smallest-Index-With-Digit-Sum-Equal-to-Index) | `LeetCode` |
 | [3870. Count Commas in Range](LeetCode/3870-Count-Commas-in-Range) | `LeetCode` |
+| [3871. Count Commas in Range II](LeetCode/3871-Count-Commas-in-Range-II) | `LeetCode` |
 | [3875. Construct Uniform Parity Array I](LeetCode/3875-Construct-Uniform-Parity-Array-I) | `LeetCode` |
 | [3876. Construct Uniform Parity Array II](LeetCode/3876-Construct-Uniform-Parity-Array-II) | `LeetCode` |
 
@@ -453,6 +473,7 @@
 | :--- | :--- |
 | [37. Sudoku Solver](LeetCode/37-Sudoku-Solver) | `LeetCode` |
 | [54. Spiral Matrix](LeetCode/54-Spiral-Matrix) | `LeetCode` |
+| [63. Unique Paths II](LeetCode/63-Unique-Paths-II) | `LeetCode` |
 | [74. Search a 2D Matrix](LeetCode/74-Search-a-2D-Matrix) | `LeetCode` |
 | [174. Dungeon Game](LeetCode/174-Dungeon-Game) | `LeetCode` |
 | [240. Search a 2D Matrix II](LeetCode/240-Search-a-2D-Matrix-II) | `LeetCode` |
@@ -656,6 +677,7 @@
 | [412. Fizz Buzz](LeetCode/412-Fizz-Buzz) | `LeetCode` |
 | [1143. Longest Common Subsequence](LeetCode/1143-Longest-Common-Subsequence) | `LeetCode` |
 | [1768. Merge Strings Alternately](LeetCode/1768-Merge-Strings-Alternately) | `LeetCode` |
+| [1844. Replace All Digits with Characters](LeetCode/1844-Replace-All-Digits-with-Characters) | `LeetCode` |
 | [2351. First Letter to Appear Twice](LeetCode/2351-First-Letter-to-Appear-Twice) | `LeetCode` |
 | [2409. Count Days Spent Together](LeetCode/2409-Count-Days-Spent-Together) | `LeetCode` |
 | [3211. Generate Binary Strings Without Adjacent Zeros](LeetCode/3211-Generate-Binary-Strings-Without-Adjacent-Zeros) | `LeetCode` |
