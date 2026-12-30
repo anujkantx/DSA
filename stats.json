@@ -1,12 +1,12 @@
 {
-  "totalSolved": 67,
+  "totalSolved": 68,
   "difficulties": {
-    "easy": 42,
+    "easy": 43,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 56,
+    "leetcode": 57,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "3870. Count Commas in Range",
+    "title": "283. Move Zeroes",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:35:40.906Z"
+    "syncedAt": "2026-12-30T19:37:03.909Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
