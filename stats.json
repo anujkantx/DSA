@@ -1,12 +1,12 @@
 {
-  "totalSolved": 54,
+  "totalSolved": 55,
   "difficulties": {
     "easy": 32,
-    "medium": 14,
+    "medium": 15,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 43,
+    "leetcode": 44,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "24. Swap Nodes in Pairs",
+    "title": "19. Remove Nth Node From End of List",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-30T19:04:59.555Z"
+    "syncedAt": "2026-12-30T19:08:06.569Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
