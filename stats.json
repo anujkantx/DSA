@@ -1,12 +1,12 @@
 {
-  "totalSolved": 68,
+  "totalSolved": 69,
   "difficulties": {
     "easy": 43,
-    "medium": 17,
+    "medium": 18,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 57,
+    "leetcode": 58,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "283. Move Zeroes",
+    "title": "46. Permutations",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:37:03.909Z"
+    "difficulty": "Medium",
+    "syncedAt": "2026-12-30T19:38:45.085Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
