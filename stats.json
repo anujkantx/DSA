@@ -1,12 +1,12 @@
 {
-  "totalSolved": 60,
+  "totalSolved": 61,
   "difficulties": {
     "easy": 36,
-    "medium": 16,
+    "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 49,
+    "leetcode": 50,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "628. Maximum Product of Three Numbers",
+    "title": "3517. Smallest Palindromic Rearrangement I",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:19:57.513Z"
+    "difficulty": "Medium",
+    "syncedAt": "2026-12-30T19:21:46.127Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
