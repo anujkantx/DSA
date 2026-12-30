@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-69-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-70-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-43-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-44-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-18-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,7 +35,7 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `43` | `67%` | `█████████░░░░░` |
+| 🟢 **Easy** | `44` | `68%` | `█████████░░░░░` |
 | 🟡 **Medium** | `18` | `28%` | `████░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `5%` | `█░░░░░░░░░░░░░` |
 
@@ -43,7 +43,7 @@
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `58` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `59` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **46. Permutations** |
+| **Latest Solved** | **1365. How Many Numbers Are Smaller Than the Current Number** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Medium` |
+| **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Wed, 30 Dec 2026 19:38:45 GMT` |
+| **Last Synchronized** | `Wed, 30 Dec 2026 19:41:53 GMT` |
 
 ---
 
@@ -77,6 +77,7 @@
 | [509. Fibonacci Number](LeetCode/Algorithms/509-Fibonacci-Number) | `LeetCode` |
 | [628. Maximum Product of Three Numbers](LeetCode/Algorithms/628-Maximum-Product-of-Three-Numbers) | `LeetCode` |
 | [704. Binary Search](LeetCode/Algorithms/704-Binary-Search) | `LeetCode` |
+| [1365. How Many Numbers Are Smaller Than the Current Number](LeetCode/Algorithms/1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number) | `LeetCode` |
 | [1480. Running Sum of 1d Array](LeetCode/Algorithms/1480-Running-Sum-of-1d-Array) | `LeetCode` |
 | [2351. First Letter to Appear Twice](LeetCode/Algorithms/2351-First-Letter-to-Appear-Twice) | `LeetCode` |
 | [3517. Smallest Palindromic Rearrangement I](LeetCode/Algorithms/3517-Smallest-Palindromic-Rearrangement-I) | `LeetCode` |
