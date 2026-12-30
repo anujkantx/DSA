@@ -1,12 +1,12 @@
 {
-  "totalSolved": 53,
+  "totalSolved": 54,
   "difficulties": {
     "easy": 32,
-    "medium": 13,
+    "medium": 14,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 42,
+    "leetcode": 43,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "92. Reverse Linked List II",
+    "title": "24. Swap Nodes in Pairs",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-30T17:57:38.472Z"
+    "syncedAt": "2026-12-30T19:04:59.555Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
