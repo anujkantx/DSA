@@ -1,12 +1,12 @@
 {
-  "totalSolved": 69,
+  "totalSolved": 70,
   "difficulties": {
-    "easy": 43,
+    "easy": 44,
     "medium": 18,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 58,
+    "leetcode": 59,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "46. Permutations",
+    "title": "1365. How Many Numbers Are Smaller Than the Current Number",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Medium",
-    "syncedAt": "2026-12-30T19:38:45.085Z"
+    "difficulty": "Easy",
+    "syncedAt": "2026-12-30T19:41:53.084Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
