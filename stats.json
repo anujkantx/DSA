@@ -1,12 +1,12 @@
 {
-  "totalSolved": 52,
+  "totalSolved": 53,
   "difficulties": {
     "easy": 32,
-    "medium": 12,
+    "medium": 13,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 41,
+    "leetcode": 42,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "486. Predict the Winner",
+    "title": "92. Reverse Linked List II",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Medium",
-    "syncedAt": "2026-12-27T18:57:40.203Z"
+    "syncedAt": "2026-12-30T17:57:38.472Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
