@@ -1,12 +1,12 @@
 {
-  "totalSolved": 62,
+  "totalSolved": 63,
   "difficulties": {
-    "easy": 37,
+    "easy": 38,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 51,
+    "leetcode": 52,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "2351. First Letter to Appear Twice",
+    "title": "509. Fibonacci Number",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:24:13.559Z"
+    "syncedAt": "2026-12-30T19:26:41.869Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
