@@ -4,7 +4,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-56-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-58-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-[![Easy](https://img.shields.io/badge/Easy-32-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Easy](https://img.shields.io/badge/Easy-34-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Medium](https://img.shields.io/badge/Medium-16-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-3-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
@@ -35,15 +35,15 @@
 
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
-| 🟢 **Easy** | `32` | `63%` | `█████████░░░░░` |
-| 🟡 **Medium** | `16` | `31%` | `████░░░░░░░░░░` |
+| 🟢 **Easy** | `34` | `64%` | `█████████░░░░░` |
+| 🟡 **Medium** | `16` | `30%` | `████░░░░░░░░░░` |
 | 🔴 **Hard** | `3` | `6%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `45` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `47` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **TakeUForward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -54,11 +54,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **442. Find All Duplicates in an Array** |
+| **Latest Solved** | **704. Binary Search** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Medium` |
+| **Difficulty** | `Easy` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Wed, 30 Dec 2026 19:11:32 GMT` |
+| **Last Synchronized** | `Wed, 30 Dec 2026 19:13:58 GMT` |
 
 ---
 
@@ -71,6 +71,7 @@
 | :--- | :--- |
 | [442. Find All Duplicates in an Array](LeetCode/Algorithms/442-Find-All-Duplicates-in-an-Array) | `LeetCode` |
 | [486. Predict the Winner](LeetCode/Algorithms/486-Predict-the-Winner) | `LeetCode` |
+| [704. Binary Search](LeetCode/Algorithms/704-Binary-Search) | `LeetCode` |
 
 ### Array
 | Problem | Platform |
