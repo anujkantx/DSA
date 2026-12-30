@@ -1,12 +1,12 @@
 {
-  "totalSolved": 59,
+  "totalSolved": 60,
   "difficulties": {
-    "easy": 35,
+    "easy": 36,
     "medium": 16,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 48,
+    "leetcode": 49,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "3536. Maximum Product of Two Digits",
+    "title": "628. Maximum Product of Three Numbers",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:18:51.718Z"
+    "syncedAt": "2026-12-30T19:19:57.513Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
