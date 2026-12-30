@@ -1,12 +1,12 @@
 {
-  "totalSolved": 63,
+  "totalSolved": 64,
   "difficulties": {
-    "easy": 38,
+    "easy": 39,
     "medium": 17,
     "hard": 3
   },
   "platforms": {
-    "leetcode": 52,
+    "leetcode": 53,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
@@ -14,11 +14,11 @@
     "codeforces": 0
   },
   "lastSyncedProblem": {
-    "title": "509. Fibonacci Number",
+    "title": "392. Is Subsequence",
     "platform": "LeetCode",
     "language": "C++",
     "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:26:41.869Z"
+    "syncedAt": "2026-12-30T19:27:55.292Z"
   },
   "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
 }
