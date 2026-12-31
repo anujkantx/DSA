@@ -1,24 +1,36 @@
 {
-  "totalSolved": 98,
+  "totalSolved": 99,
   "difficulties": {
     "easy": 59,
-    "medium": 34,
+    "medium": 35,
     "hard": 5
   },
   "platforms": {
-    "leetcode": 87,
+    "leetcode": 88,
     "geeksforgeeks": 10,
     "takeuforward": 0,
     "hackerrank": 1,
     "codechef": 0,
     "codeforces": 0
   },
+  "syncedBy": "CodeSync by Studyit.in (https://studyit.in)",
   "lastSyncedProblem": {
-    "title": "1365. How Many Numbers Are Smaller Than the Current Number",
+    "title": "237. Delete Node in a Linked List",
+    "problemId": "237",
     "platform": "LeetCode",
     "language": "C++",
-    "difficulty": "Easy",
-    "syncedAt": "2026-12-30T19:41:50.000Z"
-  },
-  "syncedBy": "CodeSync by Studyit.in (https://studyit.in)"
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+    "filePath": "LeetCode/237-Delete-Node-in-a-Linked-List/solution.cpp",
+    "readmePath": "LeetCode/237-Delete-Node-in-a-Linked-List/README.md",
+    "runtime": "9 ms (Beats 20.98%)",
+    "memory": "12.5 MB (Beats 24.94%)",
+    "tags": [
+      "Linked List"
+    ],
+    "complexityTime": "O(1)",
+    "complexitySpace": "O(1)",
+    "submissionId": "2228967034",
+    "syncedAt": "2026-12-31T15:33:15.762Z"
+  }
 }

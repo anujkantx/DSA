@@ -5,7 +5,7 @@
 
 [![Download CodeSync](https://img.shields.io/badge/Download%20Extension-CodeSync-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://studyit.in/codesync)
 [![Visit Studyit](https://img.shields.io/badge/University%20Notes%20%26%20PYQs-Studyit.in-10B981?style=for-the-badge&logo=book&logoColor=white)](https://studyit.in)
-[![Total Solved](https://img.shields.io/badge/Total%20Solved-98-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
+[![Total Solved](https://img.shields.io/badge/Total%20Solved-99-F59E0B?style=for-the-badge&logo=codeforces&logoColor=white)](#-problem-solving-statistics)
 
 <p align="center">
   <a href="https://studyit.in/codesync"><b>📥 Download CodeSync Extension</b></a> •
@@ -23,7 +23,7 @@
 <div align="center">
 
 [![Easy](https://img.shields.io/badge/Easy-59-00B8A3?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
-[![Medium](https://img.shields.io/badge/Medium-34-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
+[![Medium](https://img.shields.io/badge/Medium-35-FFC01E?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 [![Hard](https://img.shields.io/badge/Hard-5-FF375F?style=flat-square&logo=leetcode&logoColor=white)](#-difficulty-breakdown)
 
 </div>
@@ -33,14 +33,14 @@
 | Difficulty | Solved | Percentage | Progress Bar |
 | :--- | :---: | :---: | :--- |
 | 🟢 **Easy** | `59` | `60%` | `████████░░░░░░` |
-| 🟡 **Medium** | `34` | `35%` | `█████░░░░░░░░░` |
+| 🟡 **Medium** | `35` | `35%` | `█████░░░░░░░░░` |
 | 🔴 **Hard** | `5` | `5%` | `█░░░░░░░░░░░░░` |
 
 ### 🌐 Platform Breakdown
 
 | Platform | Solved | Status | Link |
 | :--- | :---: | :---: | :---: |
-| 🟡 **LeetCode** | `87` | 🟢 Active | [leetcode.com](https://leetcode.com) |
+| 🟡 **LeetCode** | `88` | 🟢 Active | [leetcode.com](https://leetcode.com) |
 | 🟢 **GeeksforGeeks** | `10` | 🟢 Active | [geeksforgeeks.org](https://practice.geeksforgeeks.org) |
 | 🔴 **Take You Forward** | `0` | 🟢 Active | [takeuforward.org](https://takeuforward.org) |
 | 🔵 **HackerRank** | `1` | 🟢 Active | [hackerrank.com](https://hackerrank.com) |
@@ -51,11 +51,11 @@
 
 | Metric | Details |
 | :--- | :--- |
-| **Latest Solved** | **1365. How Many Numbers Are Smaller Than the Current Number** |
+| **Latest Solved** | **237. Delete Node in a Linked List** |
 | **Platform** | `LeetCode` |
-| **Difficulty** | `Easy` |
+| **Difficulty** | `Medium` |
 | **Language** | `C++` |
-| **Last Synchronized** | `Wed, 30 Dec 2026 19:41:50 GMT` |
+| **Last Synchronized** | `Thu, 31 Dec 2026 15:33:15 GMT` |
 
 ---
 
@@ -408,6 +408,7 @@
 | [203. Remove Linked List Elements](LeetCode/203-Remove-Linked-List-Elements) | `LeetCode` |
 | [206. Reverse Linked List](LeetCode/206-Reverse-Linked-List) | `LeetCode` |
 | [234. Palindrome Linked List](LeetCode/234-Palindrome-Linked-List) | `LeetCode` |
+| [237. Delete Node in a Linked List](LeetCode/237-Delete-Node-in-a-Linked-List) | `LeetCode` |
 | [876. Middle of the Linked List](LeetCode/876-Middle-of-the-Linked-List) | `LeetCode` |
 
 ### Longest Common Subsequence
